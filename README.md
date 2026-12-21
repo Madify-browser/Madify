@@ -1,2 +1,116 @@
-# Madify
-Lightweight installer Madify - web browser for Windows 10 and 11, written in Rust. Under 1 MB, with 12 themes, encrypted DNS, ad blocking, and self-closing private tabs.
+<p align="center"><img src="images/icon.png" width="128" alt="Madify icon"></p>
+
+<h1 align="center">Madify</h1>
+
+<p align="center"><b>A lightweight web browser for Windows 10 and 11, written in Rust.</b></p>
+
+![Madify, a lightweight web browser for Windows, showing its volcano home page](images/home.png)
+
+**Madify is a free, lightweight web browser for Windows 10 and Windows 11.** It has 12 color themes, encrypted DNS, ad and tracker blocking, a download manager, and private tabs that close themselves.
+
+[Features](#signature-features) · [Install](#install) · [Shortcuts](#shortcuts) · [Privacy](#privacy) · [FAQ](#faq)
+
+## Why Madify
+
+The whole app, from tabs to settings, is native Rust code under 1 MB. Web pages are rendered by Microsoft's WebView2 (Chromium), which Windows 11 already includes, so sites work the way you expect. The web engine only starts when you open a website.
+
+## Signature features
+
+| | |
+| --- | --- |
+| **Living Crater** | A volcano on your home page. Its lava grows as memory use rises, and its sky follows the time of day. |
+| **Ember tab** | A private tab that burns itself, its history, and its cookies after 5 to 60 minutes. Your normal tabs stay signed in. |
+| **Fire meter** | Live memory use in the toolbar. One click puts every other tab to sleep without closing it. |
+| **Memory limit** | Choose a ceiling. Past it, tabs you are not looking at go to sleep right away. |
+
+## Everything else
+
+- **12 themes** that recolor the whole window, with dark mode and a soft light mode
+- **6 built-in wallpapers**, or your own image
+- **Downloads** with real speed, time left, pause, and resume
+- **Encrypted DNS**: Google, Cloudflare, Quad9, AdGuard, OpenDNS, CleanBrowsing, or your own server
+- **Ad and tracker blocking** for common third-party ad networks (YouTube video ads are not blocked)
+- **Four languages:** English, Indonesia, Español, 中文
+- Bookmarks, history, private windows, zoom, print, find in page, and session restore
+- Update notices inside the browser, checked against the release's SHA-256 before installing
+
+<table>
+  <tr>
+    <td><img src="images/themes.png" alt="Madify settings with 12 browser themes"></td>
+    <td><img src="images/downloads.png" alt="Madify download manager with real speed and time left"></td>
+  </tr>
+  <tr>
+    <td><img src="images/dns.png" alt="Encrypted DNS settings in the Neon theme"></td>
+    <td><img src="images/light.png" alt="Madify light mode in the Ocean theme"></td>
+  </tr>
+</table>
+
+## Install
+
+[View all releases](../../releases)
+
+| Platform | Download | Run |
+|----------|----------|-----|
+| **Windows x64** | [Madify-x64.7z](../../releases) | Run installer → launch Madify |
+| **Linux x64** | [Madify-Linux-x64.run](../../releases) | `chmod +x` → run installer |
+
+Open the installer and choose **Install now**. No administrator rights are needed. If Madify is already installed, the installer finds it and offers to update it.
+
+Madify is not code-signed yet, so Windows SmartScreen may show a warning. Compare the file's SHA-256 with the one on the release page before choosing **More info → Run anyway**.
+
+### Remove
+
+To remove Madify, open **Settings → Apps → Installed apps** in Windows. Your bookmarks and history stay unless you choose to delete them.
+
+**Requirements:** Windows 10 or 11 (64-bit) and the WebView2 Runtime, included in Windows 11.
+
+![Madify installer](images/installer.png)
+
+## Shortcuts
+
+| Keys | Action |
+| --- | --- |
+| `Ctrl+T` / `Ctrl+W` / `Ctrl+Shift+T` | New tab / close / reopen |
+| `Ctrl+Shift+E` | Ember tab |
+| `Ctrl+Shift+N` | Private window |
+| `Ctrl+Tab` | Switch tab |
+| `Ctrl+L` | Address bar |
+| `Ctrl+D` / `Ctrl+Shift+O` | Bookmark this page / all bookmarks |
+| `Ctrl+H` / `Ctrl+J` | History / downloads |
+| `Ctrl+F` | Find in page |
+| `F11`, then `F11` or `Esc` | Enter and leave full screen |
+
+## Privacy
+
+Bookmarks, history, and settings stay on your computer. Madify has no server of its own and collects no usage data. It contacts GitHub to look for new versions, and you can turn that off in **Settings → About**. The WebView2 engine is made by Microsoft and follows Microsoft's own privacy terms. Read the full privacy policy.
+
+## FAQ
+
+**Is Madify free?**
+Yes. It has no ads of its own or paid features, and you do not need an account.
+
+**Is Madify a Chromium browser?**
+Web pages are rendered by Microsoft WebView2, which is based on Chromium. The window, tabs, menus, settings, and home page are Madify's own Rust code.
+
+**Is Madify open source?**
+No. This repository holds the releases, documentation, and issue tracker.
+
+**How much memory does it use?**
+Before you open a website, only the small Madify app is running. After that, memory depends on the sites you open. The fire meter shows the current total, and the memory limit puts idle tabs to sleep.
+
+**Does it block ads?**
+It blocks common third-party ad networks and trackers. It does not block YouTube video ads.
+
+**Can I change the DNS server?**
+Yes, in **Settings → DNS**. Only Madify uses it, so your Windows settings stay the same.
+
+**Does it run on macOS or Linux?**
+Not yet. Linux is planned and macOS is under consideration, with no release date for either.
+
+## Not included yet
+
+Chrome Web Store extensions, sync between computers, and more than one normal window.
+
+---
+
+© 2026 madriztra. All rights reserved. This repository holds releases and documentation; the source code is not published.
